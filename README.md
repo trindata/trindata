@@ -30,7 +30,20 @@ CRM & Landing Pages   HubSpot · Unbounce · Elementor
 
 ### Background
 
-Before marketing, I spent three years as a PIBIC/CNPq research fellow at UFS (Brazilian National Research Council), co-authoring [5 indexed papers](https://scholar.google.com) and co-inventing a patent for a diagnostic technology for peripheral neuropathy. That scientific background is what sustains the methodological rigor I apply to business decisions — statistically sound tests, honest attribution, testable hypotheses.
+Before marketing, I spent three years as a PIBIC/CNPq research fellow at UFS (Brazilian National Research Council), co-authoring 5 indexed papers and co-inventing a patent for a diagnostic technology for peripheral neuropathy. That scientific background is what sustains the methodological rigor I apply to business decisions — statistically sound tests, honest attribution, testable hypotheses.
+
+<details>
+<summary><strong>Selected publications</strong></summary>
+
+<br>
+
+- **Development and evaluation of a rapid dermic adhesive test containing alizarine red and sodium carbonate for the diagnosis of diabetic neuropathy** — *Journal of Thermal Analysis and Calorimetry*, 2025. [DOI](https://link.springer.com/article/10.1007/s10973-025-14175-y)
+- **Analytical techniques to recognize inclusion complexes formation involving monoterpenes and cyclodextrins** — *Food Chemistry*, 339:127791, 2021. [DOI](https://www.sciencedirect.com/science/article/abs/pii/S0308814620316538)
+- **Advances of nanosystems containing cyclodextrins and their applications in pharmaceuticals** — *International Journal of Pharmaceutics*, 559:312–328, 2019. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30703500/)
+- **Physicochemical Characterization and Antinociceptive Effect of β-cyclodextrin/Lippia pedunculosa Essential Oil in Mice** — *Current Topics in Medicinal Chemistry*, 18(9), 2018. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29875002/)
+- **Inclusion complex between β-cyclodextrin and hecogenin acetate produces superior analgesic effect in animal models for orofacial pain** — *Biomedicine & Pharmacotherapy*, 93:754–762, 2017. [DOI](https://www.sciencedirect.com/science/article/abs/pii/S0753332217316578)
+
+</details>
 
 ### What's here
 
@@ -39,6 +52,6 @@ This profile is in active construction. I'm progressively open-sourcing template
 ### Elsewhere
 
 - **LinkedIn** — [linkedin.com/in/trindadeigu](https://www.linkedin.com/in/trindadeigu/)
-- **Email** — trindata.eng@gmail.com
+- **Email** — [trindata.eng@gmail.com](mailto:trindata.eng@gmail.com)
 
 <sub>PT-BR · EN (fluent) · ES (intermediate)</sub>
